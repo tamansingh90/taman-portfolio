@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins, sans-serif;
+        }
+
+        body {
+            background: #0f0f0f;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            background: #111;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: #00eaff;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            color: #00eaff;
+            text-shadow: 0 0 20px #00eaff;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background: #00eaff;
+            color: #000;
+            border-radius: 5px;
+            margin-top: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            box-shadow: 0 0 20px white;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        .title {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #00eaff;
+        }
+
+        .about,
+        .skills,
+        .projects,
+        .education,
+        .contact {
+            background: #111;
+            border-radius: 10px;
+            margin-top: 30px;
+            padding: 20px;
+        }
+
+        .skill-box {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .skill {
+            padding: 10px 15px;
+            background: #00eaff;
+            color: black;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .projects .card {
+            width: 30%;
+            background: #0f0f0f;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .projects .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px #00eaff;
+        }
+
+        .project-box {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            background: #111;
+        }
+
+        @media(max-width:768px) {
+            .projects .card {
+                width: 100%;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>MyPortfolio</h2>
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Hi, I'm Taman Sinha</h1>
+        <p>Frontend Developer | Designer | Creator</p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+
+    <section id="about" class="about">
+        <div class="title">About Me</div>
+        <p>I am a passionate web developer who loves to build modern UI and interactive websites.</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="title">My Skills</div>
+        <div class="skill-box">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">React</div>
+            <div class="skill">GitHub</div>
+            <div class="skill">Figma</div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="title">Projects</div>
+        <div class="project-box">
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>Using HTML, CSS, JS</p>
+            </div>
+            <div class="card">
+                <h3>Landing Page</h3>
+                <p>Animated UI Design</p>
+            </div>
+            <div class="card">
+                <h3>To-Do App</h3>
+                <p>JavaScript Project</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="education">
+        <div class="title">Education</div>
+        <p>🎓 BCA - Computer Science</p>
+        <p>🏫 XYZ University</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="title">Contact Me</div>
+        <input type="text" placeholder="Enter Name">
+        <input type="email" placeholder="Enter Email">
+        <textarea placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+    </section>
+
+    <footer>© 2025 Taman Sinha | All Rights Reserved</footer>
+
+</body>
+
+</html>
